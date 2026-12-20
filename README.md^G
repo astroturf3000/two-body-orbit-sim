@@ -1,0 +1,3 @@
+# Two-Body Orbital Simulator
+
+A work-in-progress Python project modeling two-body gravitational motion using NumPy and Matplotlib.
